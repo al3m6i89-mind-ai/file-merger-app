@@ -1,7 +1,7 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "notes": {
-    "ar": "تحسينات في صفحة الاشتراك.",
-    "en": "Improvements to the subscription page."
+    "ar": "زر جديد للإشعارات في الشاشة الرئيسية.\nإشعار على جوالك عند صدور تحديث جديد، أو عند اكتمال العمل على ملفاتك وأنت خارج التطبيق.\nتستطيع اختيار الإشعارات التي تصلك.",
+    "en": "A new notifications button on the home screen.\nA phone notification when a new version is out, or when your files finish while you are outside the app.\nYou choose which notifications you get."
   }
 }
