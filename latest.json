@@ -1,7 +1,7 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "notes": {
-    "ar": "التحديث صار من داخل التطبيق: ينزل ويُثبَّت دون فتح المتصفح.\nيتأكد التطبيق من أن ملف التحديث أصلي قبل تثبيته.",
-    "en": "Updates now happen inside the app: they download and install without opening the browser.\nThe app checks that an update is genuine before installing it."
+    "ar": "تحديث تجريبي للتأكد من عمل التحديث من داخل التطبيق.",
+    "en": "A trial update to confirm that updating inside the app works."
   }
 }
