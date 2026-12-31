@@ -1,7 +1,7 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "notes": {
-    "ar": "واجهة جديدة لتسجيل الدخول بحساب جوجل، وهو لازم لاستعمال التطبيق.\nصفحة تعرض تفاصيل الاشتراك ومميزاته.\nأدوات PDF جديدة ستتاح للمشتركين عند فتح الاشتراك.",
-    "en": "New sign-in screen. A Google account is now needed to use the app.\nA page with the subscription details and benefits.\nNew PDF tools for subscribers, once subscriptions open."
+    "ar": "تحسينات في صفحة الاشتراك.",
+    "en": "Improvements to the subscription page."
   }
 }
