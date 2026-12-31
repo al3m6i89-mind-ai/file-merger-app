@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "notes": {
-    "ar": "يظهر كل تحديث جديد داخل التطبيق مع زر لتنزيله.\nحماية أقوى للتطبيق، وحجم تنزيل أصغر بالنصف.",
-    "en": "New updates now appear inside the app with a download button.\nStronger app protection and half the download size."
+    "ar": "واجهة جديدة لتسجيل الدخول بحساب جوجل، وهو لازم لاستعمال التطبيق.\nصفحة تعرض تفاصيل الاشتراك ومميزاته.\nأدوات PDF جديدة ستتاح للمشتركين عند فتح الاشتراك.",
+    "en": "New sign-in screen. A Google account is now needed to use the app.\nA page with the subscription details and benefits.\nNew PDF tools for subscribers, once subscriptions open."
   }
 }
